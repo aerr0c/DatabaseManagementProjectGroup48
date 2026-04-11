@@ -1,0 +1,255 @@
+	/*All*/
+	*{
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box; 
+		font-family: Arial, sans-serif;
+	}		
+	/*Elements*/
+	body{
+		background-color: #C9F4EC;
+		font-size: 24px;
+		display: flex;
+		flex-direction: column;
+		min-height: 100vh;
+		margin: 0;
+	}
+	p{
+		color: black;
+	}
+	a{
+		text-decoration: none;
+		color: black;
+	}
+	h2 {
+		font-size: 32px;
+    	margin-top: 0;
+		text-align: center;
+		padding: 2%;
+  	}
+ 	h3 {
+    	font-size: 24px;
+    	margin-top: 0;
+		text-align: center;
+  	}
+	header{
+		font-size: 36px;
+		padding: 30px;
+	}
+	footer{
+		margin-left: auto;
+		margin-right: auto;
+		margin-top: 10px;
+		margin-bottom: 0;
+		padding: 50px;
+		background-color: rgba(0, 128, 128, 0.30);
+		font-style: italic;
+		width: 100%;
+	}
+	header, footer{
+		text-align: center;
+	}
+	hr{
+		border: 2px solid rgba(0,0,0,0);
+	}
+	table {
+        border-collapse: collapse;
+        width: 100%;
+    }
+    th, td {
+        text-align: left;
+        padding: 8px;
+		text-align: center;
+    }
+    form{
+        background-color: darkcyan;
+        padding: 10px;
+    }
+	div > form{
+		max-width: min-content;
+		margin-left: auto;
+		margin-right: auto;
+		margin-bottom: 4%;
+	}
+    input{
+        color: black;
+    }
+    input, label{
+        display: block;
+        margin: auto;
+    }
+	button{
+		padding: 2px;
+		cursor: pointer;
+	}
+	nav{
+		float: left;
+		text-align: right;
+	}
+	/*nav ul{
+		display: inline-block;
+		list-style-type: none;
+	}*/
+
+	nav ul li {
+	padding: 5px 5px 0px 5px;								/* TOP RIGHT BOTTOM LEFT, We dont' want padding for the bottom because it doubles up with the top */
+}
+
+	nav ul li a {
+	display: block;													/* Change to a block element to fill up the space */
+	padding: 20px;													/* Space inside the hyperlink */
+	background: darkblue;
+	color: white;
+	text-decoration: none;									/* Removes the underline */
+}
+
+nav ul li a:hover {
+	background: lightblue;
+}
+	a:link{
+		color: white;
+		text-decoration: none;
+    }
+	a:visited {
+		color: white;
+		text-decoration: none;
+    }
+	a:hover {
+		color: white;
+		background-color: #4EA0B8;
+		text-decoration: none;
+    }
+	a:active {
+		color: white;
+		text-decoration: none;
+    }
+   /* @media (max-width: 600px) {
+		nav, main {
+			width: 100%;
+			height: auto;
+		}
+	}*/
+
+/*	input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+input[type="submit"] {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #45a049;
+}  */
+
+
+
+	/*IDs*/
+	/*Classes*/
+	.container-fluid{
+		padding: auto;
+	}
+	.main-content{
+		flex: 1;
+	}
+	.center{
+		text-align: center;
+		padding: 2%;
+	}
+	.inviter{
+		text-align: center;
+		padding-top: 2%;
+	}
+	.navbar{
+		display: flex;
+		align-items: center;
+		padding: 20px;
+	}
+	.custom-nav-backround-color-a{
+		background-color: rgb(14, 185, 185);
+	}
+	.custom-nav-text-color-a{
+		color: black;
+	}
+	.c-home-return{
+		width: 2%;
+		text-align: center;
+		padding: 2px;
+        text-decoration: none;
+	}
+	.c-home-text{
+		width: 98%;
+		text-align: center;
+	}
+	.about-section{
+		width: 80%;
+		background-color: rgba(0, 79, 67, 0.648);
+		margin-left: auto;
+		margin-right: auto;
+		margin-top: 5%;
+		padding: 10px;
+	}
+	.about-section{
+		color: white;
+	}
+	/*Bootstrap Classes*/
+	.col-1{
+		width: 8.33%;
+    }
+	.col-2{
+		width: 16.66%;
+	}
+	.col-3{
+		width: 25%;
+	}
+	.col-4{
+		width: 33.33%;
+	}
+	.col-5{
+		width: 41.66%;
+	}
+	.col-6{
+		width: 50%;
+	}
+	.col-7{
+		width: 58.33%;
+	}
+	.col-8{
+		width: 66.66%;
+	}
+	.col-9{
+		width: 75%;
+	}
+	.col-10{
+		width: 83.33%;
+	}
+	.col-11{
+		width: 91.66%;
+	}
+	.col-12{
+		width: 100%;
+	}
+	[class*="col-"]{
+		float: left;
+		padding: 15px;
+	}
+	.row::after{
+		content: "";
+		clear: both;
+		display: table;
+	}
+	[class*="col-"] img{
+		width: 100%;
+		float: left;
+		clear: both;
+	}
