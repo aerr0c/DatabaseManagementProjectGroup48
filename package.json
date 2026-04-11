@@ -1,0 +1,25 @@
+{
+  "name": "databasemanagementprojectgroup48",
+  "version": "1.0.0",
+  "description": "application for managing a tabletop board game store.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aerr0c/DatabaseManagementProjectGroup48.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/aerr0c/DatabaseManagementProjectGroup48/issues"
+  },
+  "homepage": "https://github.com/aerr0c/DatabaseManagementProjectGroup48#readme",
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "express": "^5.2.1",
+    "mysql2": "^3.21.0"
+  }
+}
